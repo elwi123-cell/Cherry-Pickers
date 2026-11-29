@@ -1,0 +1,1 @@
+document.querySelector('.menu-toggle')?.addEventListener('click',()=>document.querySelector('.navlinks').classList.toggle('open'));document.querySelectorAll('.dropbtn').forEach(b=>b.addEventListener('click',()=>b.closest('.dropdown').classList.toggle('open')));
